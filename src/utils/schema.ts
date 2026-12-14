@@ -1,17 +1,5 @@
 import z from "zod/v4";
 
-// API Schema
-
-export const ContactEmailSchema = z
-  .strictObject({
-    name: z.string().trim(),
-    email: z.email().trim(),
-    message: z.string().trim(),
-  })
-  .required();
-
-export type ContactEmailType = z.infer<typeof ContactEmailSchema>;
-
 // MDX header schema
 
 export const TeamMetadataSchema = z.object({
