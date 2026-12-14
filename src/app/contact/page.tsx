@@ -1,4 +1,3 @@
-import ContactForm from "@/components/containers/contact-form";
 import { JsonLd } from "@/components/ui/json-ld";
 import { PageTitle } from "@/components/ui/page-title";
 import {
@@ -33,21 +32,14 @@ export default function Page() {
         need help. Typical conversations include MVP scoping, technical audits,
         product delivery, and short-term engineering support.
       </p>
-      <p className="max-w-2xl text-neutral-700 dark:text-neutral-300">
-        If you want to skip the form,{" "}
-        <a
-          href="https://calendly.com/justin-treehousetechnology/30min"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-medium text-neutral-950 underline decoration-neutral-400 underline-offset-4 hover:text-neutral-700 dark:text-neutral-100 dark:hover:text-neutral-300"
-        >
-          book a 30-minute call
-        </a>
-        .
-      </p>
-      <div className="mt-8">
-        <ContactForm />
-      </div>
+      <a
+        href="https://calendly.com/justin-treehousetechnology/30min"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center rounded-full bg-neutral-950 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-neutral-800 dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200"
+      >
+        Book a call
+      </a>
     </section>
   );
 }
