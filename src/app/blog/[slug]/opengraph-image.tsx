@@ -15,8 +15,9 @@ export const contentType = "image/png";
 
 // Image generation
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   const { metadata: { title = "FIXME: Post not found!" } = {} } =
-    getBlogPost((await params).slug) || {};
+    getBlogPost(slug) || {};
 
   return new ImageResponse(
     (
