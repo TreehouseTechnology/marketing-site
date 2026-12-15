@@ -1,5 +1,9 @@
 import { ImageResponse } from "next/og";
-import { getBlogPost } from "../utils";
+import { getBlogPost, getBlogPosts } from "../utils";
+
+export function generateStaticParams() {
+  return getBlogPosts().map(({ slug }) => ({ slug }));
+}
 
 // Image metadata
 export const size = {
@@ -10,9 +14,10 @@ export const size = {
 export const contentType = "image/png";
 
 // Image generation
-export default async function Image({ params }: { params: { slug: string } }) {
+export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
   const { metadata: { title = "FIXME: Post not found!" } = {} } =
-    getBlogPost(params.slug) || {};
+    getBlogPost(slug) || {};
 
   return new ImageResponse(
     (

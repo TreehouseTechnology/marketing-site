@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { getBlogPosts } from "@/app/blog/utils";
 
+export const dynamic = "force-static";
+
 export const baseUrl = "https://treehousetechnology.io";
 
 function toLastModified(filePath: string) {
