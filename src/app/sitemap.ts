@@ -4,7 +4,7 @@ import { getBlogPosts } from "@/app/blog/utils";
 
 export const dynamic = "force-static";
 
-export const baseUrl = "https://treehousetechnology.io";
+export const baseUrl = "https://www.treehousetechnology.io";
 
 function toLastModified(filePath: string) {
   return fs.statSync(filePath).mtime;
