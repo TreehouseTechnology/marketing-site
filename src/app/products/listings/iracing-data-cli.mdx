@@ -4,9 +4,9 @@ link: https://github.com/racedirector/iracing-data-api/blob/main/apps/iracing-da
 linkText: CLI setup
 type: open-source
 ---
-Today’s standings tell you who’s leading. Compare them with last week’s and you can see who’s catching up. The iRacing CLI lets you save those snapshots after each round without copying a single row by hand.
+One command can feed your league report all season. Run it from the terminal after each round to save the latest standings. With last week’s table on hand, your script can show who moved up and by how much.
 
 ## Details
 
-- Run `iracing-data league standings` with your league and season IDs. Filter by car class for a multiclass league.
-- Sign in to iRacing from a local checkout, then save the JSON to a file or pipe it straight into your reporting script.
+- Build the CLI from a local checkout and sign in to iRacing. Use `iracing-data league standings` with your league and season IDs.
+- Pipe the JSON straight into your script or save it to a file. Diagnostic messages stay out of the data.

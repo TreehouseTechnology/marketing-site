@@ -4,9 +4,9 @@ link: https://github.com/racedirector/iracing-data-api
 linkText: github
 type: open-source
 ---
-To fetch a race result from iRacing, you need the subsession ID. With our TypeScript and Rust clients, your editor can tell you that as you type. You don’t have to hunt through the API docs every time you add a new lookup.
+If your app already shows race results, adding league standings shouldn’t mean writing another set of HTTP requests. Our TypeScript and Rust clients cover both, so you can build on iRacing’s official Data API without maintaining your own client.
 
 ## Details
 
-- Catch a missing required field or a value of the wrong type before you send a request.
-- Use the separate TypeScript OAuth client to handle sign-in and token refresh across those calls.
+- Your editor can show you which IDs and filters each request takes and flag missing arguments before you run the code.
+- In TypeScript, add the OAuth client for sign-in and token refresh or use the standalone schemas to validate responses.
