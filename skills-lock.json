@@ -1,0 +1,21 @@
+{
+  "skills": {
+    "value-prop-statements": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "eb20cb18d255797f48077bfd4b25a98f63b189fcac4510fd497c44bf9cc51235",
+      "ref": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "skillPath": "pm-marketing-growth/skills/value-prop-statements/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    },
+    "value-proposition": {
+      "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "computedHash": "38eaa090dff0b9103d708fe1d00d4cc21910e18ae06a0f4e7b39089e7c608a61",
+      "ref": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+      "skillPath": "pm-product-strategy/skills/value-proposition/SKILL.md",
+      "source": "phuryn/pm-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
